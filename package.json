@@ -7,8 +7,12 @@
     "node": ">=22.14.0 <23"
   },
   "scripts": {
-    "build": "node --check scripts/catalog.mjs",
+    "build": "node scripts/check-syntax.mjs",
+    "check": "node scripts/check-syntax.mjs",
     "inspect": "node scripts/catalog.mjs",
+    "analyze": "node scripts/analyze.mjs",
+    "demo": "node scripts/demo.mjs",
+    "demo:memory": "node scripts/demo.mjs --transport memory",
     "test": "node --test"
   }
 }
